@@ -69,6 +69,13 @@ that way in an earlier step.
 Output `exit-code`: 0 safe for this project, 1 breaks places in it, 2 Bumpwise could not tell (the job does not fail
 on 2).
 
+## In your IDE
+
+Bumpwise is also a plugin for IntelliJ IDEA and Android Studio. It flags a change that breaks your last release while
+you type, before it's committed, and Alt+Enter on a dependency version shows what the upgrade breaks. It's free for
+Java libraries on Maven Central. Bumpwise Team adds Kotlin, private repositories and the full list of places an upgrade
+breaks, with a 30-day free trial: https://gilware.com/bumpwise/ide/?from=readme-action
+
 ## What it sees
 
 Bumpwise reads the compiled classes: calls, field reads and writes, classes you create, extend or implement, methods
