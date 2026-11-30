@@ -33,11 +33,11 @@ inputs:
   version:
     description: Bumpwise CLI version.
     required: false
-    default: '1.1.5'
+    default: '1.1.6'
   sha256:
     description: SHA-256 of the CLI jar. Required when `version` is not the default.
     required: false
-    default: 'c503e986d4ba2ce91671732820455d647c041c4c384bcb2f297a86e03a6fb1ed'
+    default: 'a2a2313029ca82a8957e9eb9bcd173e8117aee41e4d8eaafb46c409c10e76dcd'
   github-token:
     description: Token used to post the comment.
     required: false
