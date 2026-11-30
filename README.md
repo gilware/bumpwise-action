@@ -15,6 +15,11 @@ com.google.guava:guava 18.0 -> 33.8.0-jre: breaks 1 place in this project (2 bre
 
 The result goes to the job summary and, if you want, to a pull request comment that is updated on each push.
 
+The same check also works from an AI agent. In this 1-minute video, Claude Code checks a Guava upgrade with Bumpwise
+before it changes the version, then fixes the one line the new version breaks:
+
+[![Video: Claude Code checks a Guava upgrade with Bumpwise before it changes the version](https://gilware.com/assets/video/agent-upgrade.jpg)](https://youtu.be/RAP6LU-ucN8)
+
 ## Usage
 
 ```yaml
